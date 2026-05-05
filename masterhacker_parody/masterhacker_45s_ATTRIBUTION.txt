@@ -1,0 +1,20 @@
+Audio sources for masterhacker_45s_h264.mp4 and masterhacker_45s_x265.mp4
+
+Modem intro:
+Dial up modem noises.ogg
+Author: William Termini / Userpd
+Source: https://commons.wikimedia.org/wiki/File:Dial_up_modem_noises.ogg
+License: Public domain
+
+Synth music:
+Driving to the Night by Frank Schroeter
+Author: Frank Schroeter
+Source: https://commons.wikimedia.org/wiki/File:Driving_to_the_Night_by_Frank_Schroeter.ogg
+License: Creative Commons Attribution 4.0 International
+License URL: https://creativecommons.org/licenses/by/4.0/
+
+Terminal beeps and key clicks:
+Generated locally for this project by haxx0r_video/make_masterhacker_45s_beeps.py.
+
+Video:
+Generated locally for this project by haxx0r_video/render_masterhacker_45s.py.

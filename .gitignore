@@ -1,0 +1,32 @@
+# Python/cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated frame directories and checks
+previews/
+encoded_check_*.png
+*.png
+
+# Generated/intermediate audio
+*.wav
+.tmp_*.wav
+*.tmp.wav
+
+# Rendered video policy:
+# Ignore all MP4s by default, then explicitly include curated distributable finals.
+*.mp4
+!cuckoos_egg_1986_reconstruction/cuckoos_egg_1986_reconstruction_x265.mp4
+!1988_packet_hacker_reconstruction/1988_packet_hacker_reconstruction_v2_factchecked.mp4
+!dos_300baud_terminal/dos_300baud_story_long_sound_x265.mp4
+!masterhacker_parody/masterhacker_45s_x265.mp4
+!gibson_ascii_haxx0r/gibson_haxx0r_x265.mp4
+!school_dialin_haxx0r/school_haxx0r_x265.mp4
+
+# Local editor/system files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Keep shared redistributable OGG assets tracked.
